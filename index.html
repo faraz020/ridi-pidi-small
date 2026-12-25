@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f1e8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A little garden, just for you.">
+  <title>For my favorite person</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Ctext y='48' font-size='48'%3E🌸%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <audio id="background-song" src="background.mp3" preload="metadata" loop hidden></audio>
+  <a class="skip" href="#letter">Skip to the letter</a>
+  <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+    <div class="welcome-frame" aria-hidden="true"></div>
+    <div class="welcome-flowers" aria-hidden="true"></div>
+    <div class="welcome-copy">
+      <span class="little-flower" aria-hidden="true">✿</span>
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+      <h1 id="welcome-title">Hi, <em>my favorite.</em></h1>
+      <p>I got you flowers.<br>The kind you can keep forever.</p>
+      <button class="open-button" id="open-garden" type="button">Come on in <span aria-hidden="true">↗</span></button>
+      <span class="welcome-signoff">with all the love in the world</span>
+    </div>
+    <span class="welcome-bottom">PICKED WITH LOVE. KEPT JUST FOR YOU.</span>
+  </section>
+
+  <div id="garden" hidden>
+    <header class="masthead">
+      <a href="#" id="back-to-welcome" class="wordmark"><span aria-hidden="true">✿</span> for my favorite person</a>
+      <button class="motion-button" id="motion" type="button" aria-pressed="false"><span aria-hidden="true">Ⅱ</span> Pause flowers</button>
+    </header>
+    <main>
+      <section class="portrait-section" aria-labelledby="garden-title">
+        <div class="garden-heading">
+          <p class="eyebrow">SOME FLOWERS, AND A WHOLE LOT OF LOVE</p>
+          <h2 id="garden-title" tabindex="-1">My world is warmer<br><em>with you in it.</em></h2>
+        </div>
+        <div class="portrait-stage" aria-label="Her portrait surrounded by eight slowly spinning pink peonies">
+          <div class="orbit-line" aria-hidden="true"></div>
+          <span class="stage-star star-left" aria-hidden="true">✧</span>
+          <span class="stage-star star-right" aria-hidden="true">✧</span>
+          <div class="bloom bloom-1" aria-hidden="true"><img src="peony-1.webp" alt="" width="800" height="800"></div>
+          <div class="bloom bloom-2" aria-hidden="true"><img src="peony-1.webp" alt="" width="800" height="800"></div>
+          <div class="bloom bloom-3" aria-hidden="true"><img src="peony-2.webp" alt="" width="800" height="800"></div>
+          <div class="bloom bloom-4" aria-hidden="true"><img src="peony-2.webp" alt="" width="800" height="800"></div>
+          <div class="bloom bloom-5" aria-hidden="true"><img src="peony-3.webp" alt="" width="800" height="800"></div>
+          <div class="bloom bloom-6" aria-hidden="true"><img src="peony-3.webp" alt="" width="800" height="800"></div>
+          <div class="bloom bloom-7" aria-hidden="true"><img src="peony-1.webp" alt="" width="800" height="800"></div>
+          <div class="bloom bloom-8" aria-hidden="true"><img src="peony-1.webp" alt="" width="800" height="800"></div>
+          <figure class="portrait">
+            <div class="photo-frame"><img src="her.jpg" alt="My favorite person, smiling in a mirror selfie" width="900" height="1600" fetchpriority="high"></div>
+          </figure>
+        </div>
+        <p class="stage-caption">the prettiest flower in my garden</p>
+        <a class="letter-link" href="#letter">I have something to tell you <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="letter-section" id="letter" aria-labelledby="letter-title">
+        <div class="letter-border">
+          <div class="letter-top" aria-hidden="true"><span></span>✿<span></span></div>
+          <p class="eyebrow">EVERY WORD, FROM ME TO YOU</p>
+          <h2 id="letter-title">My favorite person,</h2>
+          <div class="letter-words">
+            <p>without i wouldnt have been able to get myself back together.</p>
+            <p>by basking in your warm light i was able to be happy and smile a lot.</p>
+            <p>one thing is certain i will never dislike you because you're my favorite person.</p>
+            <p>Spending time with you makes time go by so fast and i am always left begging for more</p>
+            <p class="love">I love you</p>
+          </div>
+          <span class="letter-heart" aria-hidden="true">♡</span>
+        </div>
+      </section>
+    </main>
+    <footer><p>Just you. Always you.</p></footer>
+  </div>
+  <noscript><style>.welcome{display:none}#garden[hidden]{display:block}</style></noscript>
+</body>
+</html>
